@@ -1,4 +1,4 @@
-import { ArrowUp, Github, Instagram, Linkedin, Mail } from 'lucide-react';
+import { ArrowUp, Github, Linkedin, Mail } from 'lucide-react';
 import { profile } from '../data/profile';
 import { MagneticButton } from './ui/MagneticButton';
 
@@ -31,7 +31,6 @@ export function Footer() {
             { label: 'Email', href: `mailto:${profile.socials.email}`, icon: Mail, external: false },
             { label: 'GitHub', href: profile.socials.github, icon: Github, external: true },
             { label: 'LinkedIn', href: profile.socials.linkedin, icon: Linkedin, external: true },
-            { label: 'Instagram', href: profile.socials.instagram, icon: Instagram, external: true },
           ].map((social) => {
             const Icon = social.icon;
             return (

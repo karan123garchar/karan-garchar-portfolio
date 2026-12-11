@@ -20,7 +20,6 @@ export const profile = {
     phone: '+91 9023203306',
     github: 'https://github.com/karan123garchar',
     linkedin: 'https://www.linkedin.com/',
-    instagram: 'https://www.instagram.com/',
   },
 
   about: {

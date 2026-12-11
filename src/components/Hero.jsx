@@ -6,7 +6,6 @@ import {
   ArrowDownRight,
   Download,
   Github,
-  Instagram,
   Linkedin,
   Mail,
   MapPin,
@@ -207,7 +206,6 @@ export function Hero() {
                 { label: 'Email', href: `mailto:${profile.socials.email}`, icon: Mail, external: false },
                 { label: 'GitHub', href: profile.socials.github, icon: Github, external: true },
                 { label: 'LinkedIn', href: profile.socials.linkedin, icon: Linkedin, external: true },
-                { label: 'Instagram', href: profile.socials.instagram, icon: Instagram, external: true },
               ].map((social) => {
                 const Icon = social.icon;
                 return (

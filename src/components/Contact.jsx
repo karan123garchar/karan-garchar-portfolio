@@ -4,7 +4,6 @@ import {
   AlertCircle,
   CheckCircle2,
   Github,
-  Instagram,
   Linkedin,
   Mail,
   MapPin,
@@ -191,7 +190,6 @@ export function Contact() {
                   {[
                     { label: 'GitHub', href: profile.socials.github, icon: Github },
                     { label: 'LinkedIn', href: profile.socials.linkedin, icon: Linkedin },
-                    { label: 'Instagram', href: profile.socials.instagram, icon: Instagram },
                   ].map((item) => {
                     const Icon = item.icon;
                     return (
