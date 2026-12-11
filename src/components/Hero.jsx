@@ -22,9 +22,9 @@ import { TiltCard } from './ui/TiltCard';
 gsap.registerPlugin(ScrollTrigger);
 
 const FLOATING_TECH = [
-  { label: 'Flutter · Dart', position: '-top-5 -left-6 hidden sm:flex', delay: 0.7 },
-  { label: 'Firebase · Firestore', position: 'top-1/3 -right-8 hidden md:flex', delay: 0.9 },
-  { label: 'Laravel · MySQL', position: '-bottom-4 left-6 hidden sm:flex', delay: 1.1 },
+  { label: 'Flutter · Dart', position: '-top-5 left-4 hidden sm:flex', delay: 0.7 },
+  { label: 'Firebase · Firestore', position: '-top-5 right-4 hidden md:flex', delay: 0.9 },
+  { label: 'Laravel · MySQL', position: '-bottom-5 right-6 hidden sm:flex', delay: 1.1 },
 ];
 
 const PARTICLES = [
@@ -285,14 +285,20 @@ export function Hero() {
             ))}
 
             {/* Main 3D Tilt Frame */}
-            <TiltCard className="relative z-10 overflow-hidden rounded-2xl border border-gold/40 bg-charcoal p-2.5 shadow-card">
-              <div className="relative aspect-[4/5] w-full overflow-hidden rounded-xl bg-gradient-to-b from-card to-obsidian">
+            <TiltCard className="relative z-10 overflow-hidden rounded-2xl border border-gold/45 bg-gradient-to-b from-card to-obsidian p-3 shadow-card">
+              {/* Architectural gold corner brackets */}
+              <span aria-hidden="true" className="pointer-events-none absolute top-2 left-2 z-20 h-4 w-4 border-t-2 border-l-2 border-gold/80 rounded-tl-md" />
+              <span aria-hidden="true" className="pointer-events-none absolute top-2 right-2 z-20 h-4 w-4 border-t-2 border-r-2 border-gold/80 rounded-tr-md" />
+              <span aria-hidden="true" className="pointer-events-none absolute bottom-2 left-2 z-20 h-4 w-4 border-b-2 border-l-2 border-gold/80 rounded-bl-md" />
+              <span aria-hidden="true" className="pointer-events-none absolute bottom-2 right-2 z-20 h-4 w-4 border-b-2 border-r-2 border-gold/80 rounded-br-md" />
+
+              <div className="relative aspect-[4/5] w-full overflow-hidden rounded-xl bg-obsidian">
                 {!imageFailed ? (
                   <img
                     src={profile.profileImage}
                     alt={`${profile.name} — ${profile.title}`}
                     onError={() => setImageFailed(true)}
-                    className="h-full w-full object-cover object-center transition-transform duration-700 hover:scale-105"
+                    className="h-full w-full object-cover object-[50%_18%] brightness-[0.95] contrast-[1.06] saturate-[0.92] transition-transform duration-700 hover:scale-105"
                   />
                 ) : (
                   <div className="flex h-full w-full flex-col items-center justify-between p-8 text-center">
@@ -321,14 +327,18 @@ export function Hero() {
                   </div>
                 )}
 
-                {/* Subtle bottom vignette */}
+                {/* Luxury studio edge vignette so portrait blends into obsidian theme */}
                 <div
                   aria-hidden="true"
-                  className="pointer-events-none absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-obsidian/80 to-transparent"
+                  className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_40%,transparent_52%,rgba(11,11,11,0.72)_100%)]"
+                />
+                <div
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-obsidian via-obsidian/45 to-transparent"
                 />
               </div>
 
-              <div className="mt-3 flex items-center justify-between px-2 pb-1">
+              <div className="mt-3.5 flex items-center justify-between px-2 pb-1">
                 <div>
                   <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-gold">
                     Focus
