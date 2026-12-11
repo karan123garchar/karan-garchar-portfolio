@@ -1,0 +1,13 @@
+Place your personal assets here:
+
+1. Profile Photograph:
+   public/images/1786017986504.jpg
+
+2. Project Screenshots (optional — schematic fallbacks render automatically if omitted):
+   public/images/projects/krishna-dairy-farm.jpg
+   public/images/projects/influencer-campaign.jpg
+   public/images/projects/vel-riders.jpg
+   public/images/projects/currency-converter.jpg
+
+3. Resume PDF:
+   public/resume.pdf
